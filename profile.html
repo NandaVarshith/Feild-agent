@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Profile | Connect Farmers</title>
+  <link rel="stylesheet" href="css/profile.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="logo">🌾 Connect Farmers</div>
+    <nav>
+      <a href="index.html" class="nav-btn">Home</a>
+      <a href="create.html" class="nav-btn">Create Post</a>
+    </nav>
+  </header>
+
+  <main class="profile-container">
+    <section class="profile-info">
+      <img src="assets/images/default-user.png" alt="Profile Picture" class="profile-pic" />
+      <div class="profile-details">
+        <h2 id="profileName">Farmer</h2>
+        <p id="profileBio">Sharing knowledge and experiences from the fields 🌱</p>
+        <div class="stats">
+          <span id="totalPosts">Posts: 0</span>
+          <span id="totalLikes">Likes: 0</span>
+          <span id="totalComments">Comments: 0</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="user-posts">
+      <h3>Your Posts</h3>
+      <div id="userPosts" class="post-list"></div>
+    </section>
+  </main>
+
+  <script src="js/profile.js"></script>
+</body>
+</html>

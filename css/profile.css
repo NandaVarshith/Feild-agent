@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f5f7f2;
+  color: #333;
+  min-height: 100vh;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #3a6b35;
+  color: white;
+  padding: 15px 25px;
+}
+
+.logo {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+.nav-btn {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  background: #5c9b46;
+  padding: 8px 14px;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.nav-btn:hover {
+  background: #76b36e;
+}
+
+.profile-container {
+  max-width: 800px;
+  margin: 30px auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 20px;
+}
+
+.profile-info {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 15px;
+}
+
+.profile-pic {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  margin-right: 20px;
+  border: 3px solid #3a6b35;
+}
+
+.profile-details h2 {
+  color: #3a6b35;
+}
+
+.stats {
+  margin-top: 8px;
+  display: flex;
+  gap: 15px;
+  font-weight: 600;
+  color: #3a6b35;
+}
+
+.user-posts {
+  margin-top: 25px;
+}
+
+.user-posts h3 {
+  margin-bottom: 10px;
+  color: #3a6b35;
+}
+
+.post-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.post-card {
+  background: #f9fff8;
+  border: 1px solid #cde5c1;
+  border-radius: 10px;
+  padding: 15px;
+}
+
+.post-content {
+  margin-bottom: 8px;
+}
+
+.post-image {
+  width: 100%;
+  border-radius: 8px;
+}
